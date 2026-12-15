@@ -1,0 +1,8 @@
+.venv/
+.jupyter_tmp/
+.streamlit_tmp/
+.matplotlib_cache/
+data/creditcard.csv
+data/.sklearn_cache/
+__pycache__/
+*.pyc
